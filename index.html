@@ -1,15 +1,48 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./style.css">
     <title>Tic Tac Toe</title>
-    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
+    <div class="main-container">
+        <header>
+            <h1>Tic Tac Toe</h1>
+            <div class="turn-indicator">
+                <span class="player-x active">X</span>
+                <span class="player-o">O</span>
+            </div>
+        </header>
 
+        <div class="game-board" id="board">
+            <div onclick="handleClick(0)" class="cell"></div>
+            <div onclick="handleClick(1)" class="cell"></div>
+            <div onclick="handleClick(2)" class="cell"></div>
+            <div onclick="handleClick(3)" class="cell"></div>
+            <div onclick="handleClick(4)" class="cell"></div>
+            <div onclick="handleClick(5)" class="cell"></div>
+            <div onclick="handleClick(6)" class="cell"></div>
+            <div onclick="handleClick(7)" class="cell"></div>
+            <div onclick="handleClick(8)" class="cell"></div>
+        </div>
+
+        <footer>
+            <button onclick="restartGame()" class="restart-btn">Spiel Neustarten</button>
+        </footer>
+    </div>
+
+    <div id="result-overlay" class="overlay d-none">
+        <div class="overlay-content">
+            <h2 id="winner-text">Spieler X gewinnt!</h2>
+            <button onclick="restartGame()" class="restart-btn primary">Neues Spiel</button>
+        </div>
+    </div>
 
 <script src="./script.js"></script>
     
